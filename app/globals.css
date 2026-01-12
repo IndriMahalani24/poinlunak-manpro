@@ -1,0 +1,95 @@
+
+@import "tailwindcss";
+
+html, body {
+  background: #f7f7f9;
+  color: #4d0505;
+  font-family: 'Inter', 'Segoe UI', 'Roboto', Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+a {
+  color: #4d0505;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: #FFD700;
+  text-decoration: underline;
+}
+
+main, .container, .content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 12px;
+}
+
+button, .btn {
+  background: #fff;
+  color: #572000;
+  border: 1px solid rgb(221, 186, 114);
+  border-radius: 6px;
+  padding: 7px 18px;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.15s, border 0.15s;
+  box-shadow: none;
+}
+button:hover, .btn:hover {
+  background: rgb(221, 186, 114);
+  border-color: rgb(221, 186, 114);
+}
+button:active, .btn:active {
+  background: rgb(221, 186, 114);
+  border-color: rgb(221, 186, 114);
+}
+
+input, select, textarea {
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  padding: 7px 12px;
+  font-size: 15px;
+  background: #fff;
+  color: #4d0505;
+  outline: none;
+  transition: border 0.15s;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #875600;
+}
+
+.card, .box, .panel {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 18px 16px;
+  margin-bottom: 18px;
+  box-shadow: none;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #fff;
+}
+th, td {
+  border: 1px solid #e5e7eb;
+  padding: 8px 10px;
+  text-align: left;
+}
+th {
+  background: #f3f4f6;
+  font-weight: 600;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #f3f4f6;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 6px;
+}
