@@ -136,6 +136,7 @@ poin-lunak/
 |------|-------|----------|
 | Admin | admin1@poinlunak.com | admin123 |
 | Admin | admin2@poinlunak.com | admin123 |
+| Kasir | kasir1@poinlunak.com | kasir123 |
 | Member | budi@example.com | member123 |
 
 > Lihat `prisma/seed.mjs` untuk daftar lengkap akun member
