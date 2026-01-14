@@ -187,7 +187,8 @@ export default function KasirDashboardPage() {
       }
     } catch (err) {
       console.error(err);
-      alert('Terjadi kesalahan saat checkout');
+      const errorMessage = err instanceof Error ? err.message : String(err);
+      alert(`Terjadi kesalahan saat checkout: ${errorMessage}`);
     } finally {
       setProcessing(false);
     }

@@ -38,8 +38,8 @@ model transactions {
   points_gained     Int
   created_at        DateTime   @default(now())
 
-  users_id          Int
-  user              users      @relation(fields: [users_id], references: [id])
+  users_id          Int?
+  user              users?     @relation(fields: [users_id], references: [id])
 }
 model reward_items {
   id               Int       @id @default(autoincrement())
